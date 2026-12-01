@@ -12,12 +12,12 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-  "httpx>=0.28.1,<0.29",
+  "httpx>=0.28.1,<0.30",
   "mypy>=1.17.1,<2",
   "pip-audit>=2.9.0,<3",
   "pytest>=8.4.1,<9",
   "pytest-cov>=6.2.1,<7",
-  "ruff>=0.12.10,<0.14",
+  "ruff>=0.12.10,<0.18",
 ]
 
 [tool.uv]
